@@ -1,0 +1,20 @@
+{
+  "name": "gestor-reglas-notificacion",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:front": "npm run dev -w frontend",
+    "dev:back": "npm run dev -w backend",
+    "build": "npm run typecheck -w backend && npm run build -w frontend",
+    "lint": "npm run lint -w frontend",
+    "test": "npm run test -w backend"
+  }
+}
