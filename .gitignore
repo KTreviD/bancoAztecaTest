@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+# Compilados de React
+dist/
+build/
+
+# Logs y sistema
+*.log
+coverage/
+.DS_Store
+Thumbs.db
